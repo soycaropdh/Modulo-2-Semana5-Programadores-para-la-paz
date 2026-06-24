@@ -1,0 +1,17 @@
+
+¿Qué hace esta ruta?
+app.post('/reporte', (req, res))
+
+Esta ruta utiliza el método POST para enviar informacion enviada por un usuario a través 
+de la ruta /reporte. El servidor toma el valor de mensaje enviado en el 
+cuerpo de la solicitud (req.body.mensaje) y responde con un objeto JSON 
+indicando que el reporte fue recibido junto con el mensaje enviado.
+
+¿Para qué podría servir en una aplicación comunitaria?
+
+Podría utilizarse para que los miembros de una comunidad envíen 
+reportes, sugerencias, quejas o alertas sobre alguna situación. 
+Por ejemplo, una persona podría reportar un problema en su barrio y la aplicación 
+recibiría el mensaje para posteriormente ser revisado por los responsables 
+de la comunidad.
+

@@ -1,0 +1,7 @@
+
+Al copiar la ruta http://localhost:3000 en el navegador, se muestra el mensaje: Servidor activo
+
+Al acceder a la ruta http://localhost:3000/saludo, se muestra el mensaje: Hola, soy Carolina Palma
+
+Al ingresar a la ruta http://localhost:3000/mensaje/Carolina, 
+se muestra el mensaje: Hola Carolina

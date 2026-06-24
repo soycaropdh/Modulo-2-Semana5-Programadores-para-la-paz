@@ -1,0 +1,17 @@
+
+Las APIs pueden ayudar a que las comunidades compartan información, reportes o alertas
+
+de manera más organizada ya que las APIs son servicios que contienen diferentes funciones 
+
+creadas para resolver diferentes necesidades. Existen APIs ya desarrolladas para muchas 
+
+tareas, pero también es posible crear APIs personalizadas según las necesidades de una comunidad.
+
+A través de estas interfaces, la información enviada por un usuario puede ser recibida, procesada 
+
+y enviada a las personas que la necesiten. Esto permite que los reportes y alertas lleguen 
+
+de forma rápida y ordenada, evitando la pérdida de información. Además, facilitan la comunicación 
+
+entre diferentes aplicaciones y plataformas. 
+
